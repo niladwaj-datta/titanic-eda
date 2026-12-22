@@ -1,6 +1,6 @@
 # Titanic Passenger Analysis
 
-**Niladwaj Datta** · Exploratory data analysis · GDGC AIML
+**Niladwaj Datta** · Exploratory data analysis · GDGC MSIT
 
 A Python analysis of the Titanic passenger dataset: who was on board, how fares differed by class, and what share of passengers survived. The work covers cleaning, summary statistics, and charts built with Pandas, NumPy, Matplotlib, and Seaborn.
 
@@ -69,10 +69,10 @@ titanic-eda/
 └── titanic_eda.py
 ```
 
-`titanic_eda.py` is the Colab notebook export for this GDGC AIML evaluation, kept as the analysis script.
+`titanic_eda.py` is the Colab notebook export for this GDGC MSIT evaluation, kept as the analysis script.
 
 ## LinkedIn
 
 Use this repo as a Featured item, or paste this into a post or the Featured description:
 
-> I analyzed the Titanic passenger dataset in Python (Pandas, Matplotlib, Seaborn): cleaned missing age and embarkation values, removed duplicate passengers, and compared age bands, gender, class, average fare by class, and survival. The write-up and script are on GitHub.
+> I analyzed the Titanic passenger dataset in Python (Pandas, Matplotlib, Seaborn) for GDGC MSIT: cleaned missing age and embarkation values, removed duplicate passengers, and compared age bands, gender, class, average fare by class, and survival. The write-up and script are on GitHub.
